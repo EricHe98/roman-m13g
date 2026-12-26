@@ -4,7 +4,7 @@ import pandas as pd, numpy as np
 from wise import wise,visits
 from concurrent.futures import ThreadPoolExecutor
 def score(key,ra,dec,t0,t1):
- # Gaia t = days since 2010-01-01 (MJD 55197.5)
+ # Gaia t = days since 2010-01-01 (MJD 55197.0)
  o=wise(str(key),ra,dec); neo=visits(o['neo'],ra,dec); r=dict(source_id=key)
  tm=o['2mass']; aw=o['allwise']
  if len(tm) and tm._r.iloc[0]<3: r.update(K=tm.Kmag.iloc[0],J=tm.Jmag.iloc[0],H=tm.Hmag.iloc[0],tm_r=tm._r.iloc[0])
@@ -18,7 +18,7 @@ def score(key,ra,dec,t0,t1):
    e1=('w1sigmpro','median'),e2=('w2sigmpro','median'),s2=('w2mpro','std')).reset_index(drop=True)
  v=v[v.n>=3]; r['nvisit_ir']=len(v)
  if len(v)<5: return r
- dip_mjd=55197.5+t0; r['dip_mjd']=dip_mjd
+ dip_mjd=55197.0+t0; r['dip_mjd']=dip_mjd
  # baseline: AllWISE-era + NEOWISE visits ending >3yr before dip, else earliest 4
  early=v[v.mjd<dip_mjd-3*365.25]
  if len(early)<3: early=v.head(4)
@@ -26,7 +26,7 @@ def score(key,ra,dec,t0,t1):
  r.update(base_w1=base1,base_w2=base2,early_n=len(early),early_std2=float(np.std(early.w2)) if len(early)>1 else np.nan,
    early_range2=float(early.w2.max()-early.w2.min()))
  # event window: 4yr before dip start to 2yr after dip end
- ev=v[(v.mjd>=dip_mjd-4*365.25)&(v.mjd<=55197.5+t1+2*365.25)]
+ ev=v[(v.mjd>=dip_mjd-4*365.25)&(v.mjd<=55197.0+t1+2*365.25)]
  if len(ev):
   i=ev.w2.idxmin(); r.update(peak_w2=v.loc[i,'w2'],peak_w1=v.loc[i,'w1'],peak_mjd=v.loc[i,'mjd'],
    bright2=float(base2-v.loc[i,'w2']),bright1=float(base1-v.loc[i,'w1']),peak_n=int(v.loc[i,'n']))
@@ -36,7 +36,8 @@ def score(key,ra,dec,t0,t1):
  return r
 if __name__=='__main__':
  import json
- o=pd.read_csv('negative-results/planetary-collision/classified.csv')
+ src='negative-results/planetary-collision/classified.csv'
+ o=pd.read_csv(src if os.path.exists(src) else src+'.gz')
  runs=json.load(open('negative-results/planetary-collision/runs.json'))
  m=o[o.source_id.isin([int(k) for k in runs])].copy()
  print('WISE pool',len(m),flush=True)

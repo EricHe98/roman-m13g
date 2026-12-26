@@ -1,50 +1,77 @@
-# Negative result · no second HD 166191, and one dusty lead that won't settle
+**Why this stopped**  TYC 5360-1167-1 really faded. Three of four infrared measurements cleared our follow-up threshold, and the star had a bright dust disc and deep dips years before 2019. A planetary collision remains **inconclusive**.<br>
+**What could reopen it**  Spectra during and outside a dip could expose accretion. Simultaneous optical and resolved infrared monitoring could test whether fresh dust appears before a new fade.
 
-**Why this stopped:** An all-sky Gaia DR4 search for main-sequence stars that stayed faint for months recovered the known collision HD 166191 at the top, and the only other real dip-plus-brightening signal sits in a disk so bright that ordinary disk variability can't be separated from a collision in these archives.
-Spectroscopy of that lead, or a search that starts from infrared brightening instead of Gaia dips, could reopen the question.
+# A dusty star that keeps fading · Inconclusive evidence for a collision
 
-When two young planetary embryos collide, hot dust glows in the infrared for years, and some of it drifts in front of the star and dims it for months. Astronomers know only a handful of these events, so we asked whether Gaia's DR4 light curves hide another one. The search had to prove itself on the known cases first, and an independent review then caught a missing chunk of sky and a lead we'd overlooked, so the numbers below come from the corrected, full-sky run.
+A collision between growing planets could throw hot dust into orbit. The dust would shine in infrared light and might later block our view of the star. We checked 5,243 stars for long fades and followed the eligible ones in infrared light. The search recovered [HD 166191](https://arxiv.org/abs/2203.02366), a published impact candidate. **We found no convincing new collision.**
 
-HD 166191 stands alone at the top. One other star, Gaia 2995576720721521280, really did dim for months while its infrared light rose, but it already carried an enormous dusty disk in 2010. That makes it a lead for a telescope rather than a discovery, and it's the reason this report claims a bounded null rather than a clean one.
+One result is worth keeping. A star in Lepus, about 2,160 light-years away, lost a typical **12% of its visible light** on the nights we could check in spring and summer 2019. A second telescope saw it too. Its infrared light rose in the same year. We fitted the star and its neighbour separately in a decade of infrared images. The extra light falls close to the fading star. The crucial missing observation is an infrared measurement during the 131 days spanned by the main Gaia dips.
 
-![HD 166191's Gaia dip and infrared brightening, every scored dip in WISE with HD 166191 and the dusty lead marked, and SPHEREx spectra](figure.png)
+- **Established** — Repeated, almost colourless fading. Gaia and ASAS-SN agree. Earlier ASAS observations show similar episodes in 2001 and 2005.
+- **Probable** — Infrared brightening associated with this star. The September 3.4 µm change reaches only 2.35 times the empirical scatter. The four-measurement test failed.
+- **Inconclusive** — A new impact. Changes in an existing disc can both obscure the star and alter how much starlight the dust absorbs. The data cannot establish their order.
 
-## What the search did
+![ASAS-SN and Gaia dimming, a decade of infrared changes, the retrospective rank, and two September difference images with the star and neighbour marked](figure.png)
 
-Gaia's variability table made the first cut across the whole sky: at least 40 visits, a deepest point 0.18 mag or more below the median, almost no bright-side excursion, and a skewed, otherwise quiet curve, with catalogued eclipsing binaries, young objects, and long-period variables dropped. A main-sequence cut requiring a good parallax, G < 16, and an absolute magnitude consistent with colour removed R Coronae Borealis giants and red giants. Trimmed range, depth, and colour–magnitude band cuts then left 5,243 stars, and we measured every epoch light curve.
+*In A, dashed lines mark WISE observations. The three off-scale losses are 0.64, 0.93 and 3.23 mag. The first two markers overlap. In B, we separate the markers by 26 days for legibility. Both bands were measured together. In C, a higher score requires both colours to brighten twice. In D, red marks extra light near the circle. The cross marks the neighbouring star. East is right.*
 
-A qualifying dip had to stay faint through two or more visits spanning at least 30 days, with every transit in those visits faint, because single-transit glitches turned out to be common. We kept every qualifying run rather than only the longest. The infrared test compares NEOWISE visits from two years before each dip through a year after it against a baseline that ends two years before the dip begins, so the baseline can't contain the event it's measuring.
+## What was already known
 
-| Stage | Stars |
-|---|---:|
-| Gaia variability dippers, all sky | 124,775 |
-| Main-sequence colour–magnitude cut | 12,834 |
-| Epoch light curves measured | 5,243 |
-| Stars with a sustained dip | 1,556 |
-| Scored in NEOWISE (a two-year baseline exists) | 960 |
+This star is **TYC 5360-1167-1**, also TIC 317603510, Gaia DR4 2995576720721521280, 2MASS J05543998−1447038 and Peyton-2. Several public analyses from December 2026 report this star. We independently selected it in the survey and then used those reports during follow-up. The ASAS-SN data below come from Kim’s deposit. **We claim no discovery priority.**
 
-## Benchmarks, and what they forced us to change
+| Earlier record | Earlier measurement | Check here |
+|---|---|---|
+| [Olafson, bright sample](https://github.com/carson-olaf/gaia-dr4-deep-dimming/blob/230c4144d00df0ee52d2c981429637c91cdcf6ea/verify/arm2_bright_vetted.csv) and [Kochenin, all-sky sample](https://github.com/YourKey/gaia-dr4-anomalies/blob/d7acba0f4832604863311d03ddd11f58fc8761e1/data/allsky_meta.csv) | Included among 344 and 1,807 stars respectively | Fourth by the original W2 statistic, second of 951 under the retrospective rule |
+| [Kochenin, infrared steps](https://github.com/YourKey/gaia-dr4-anomalies/blob/d7acba0f4832604863311d03ddd11f58fc8761e1/data/ir_steps_meta.csv) | 2019.15 step, +5.95% and +7.90% in the blended light | Separate fits to both stars, two seasons below |
+| [Kim, JJS-DIP-DY-K, 25 December version](https://doi.org/10.5281/zenodo.25629309) | 12 faint Gaia transits, renewed fading in 2026 and an infrared rise | 12 transits in six groups, plus 24 independent ground-based nights in the shorter fixed window |
+| [Peyton, § on Peyton-2, revision dated 26 December](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities) | Dips back to 2001. Deblended unTimely flux up about 11% in February 2019 in each band | From individual WISE frames, +8.9% and +10.3% relative to February 2018. Reference levels differ. Both methods share the WISE photons. |
 
-HD 166191 fell 0.23 mag and stayed faint for at least 157 days while NEOWISE brightened by 0.48 mag in W2 and 0.32 mag in W1. But it wasn't dust-free beforehand: its 2010 colours (W1−W2 = 0.76, K−W2 = 1.23) show a bright debris disk, so a strict clean-baseline rule would reject the best-known example. We keep clean and dusty hosts in separate tiers, where clean means bare-star colours and a flat pre-dip NEOWISE series. ASASSN-21qj shows the clean pattern, brightening 0.83 mag in W2 from 2017 and fading back by 2023, though its optical dip came after Gaia. Gaia-GIC-1 ([arXiv:2603.10952](https://arxiv.org/abs/2603.10952)) would pass the dip classifier; the G < 16 brightness cut is what excludes it.
+## What decided the follow-up
 
-Injections through the full pipeline, preselection included, recover 90% of 0.20-mag dips lasting 400 days but only 52% at 150 days and 16% of deep 90-day dips. The trimmed-range cut does most of that damage. This search was never sensitive to brief collisions, and the report shouldn't be read as though it were.
+### Visible light
 
-## The lead, and why the archives can't settle it
+We froze the interval at the centres of the first and last qualifying Gaia bins, 1 April to 11 August 2019. ASAS-SN measured a median **0.134 mag** fade on 24 nights, compared with 189 nights outside the event in the same cameras. The empirical scatter was 0.018 mag. Including flagged detections gives 0.124 mag on 32 nights. An 82-day gap leaves the duration of any individual dip uncertain.
 
-Gaia 2995576720721521280 is an A/F-type main-sequence star about 2,160 light-years away. It sat within 0.01 mag of baseline for roughly forty Gaia visits, dropped 0.11–0.20 mag across five visits spanning 131 days in 2019, and recovered. NEOWISE moved at the same time: seven baseline W2 visits sit between 9.665 and 9.733, while the dip-era visits read 9.576, 9.585, and 9.613, with W1 brightening too and clean quality flags throughout. SPHEREx still sees warm dust in 2025–26, about 1.7 times the photosphere near 4.3 µm.
+Gaia measured 12 faint transits between 1 April and 6 October. The median change in blue minus red was −0.001 mag in the 11 with both colours. The nearby star changed by just +0.001 mag in Gaia G. Separate Gaia measurements on 3 March were near normal after the February infrared visit. ASAS-SN also recorded earlier short lows. Picking the first Gaia dip as the onset would create a misleading sequence.
 
-The problem is the host. Its 2010 W3 and W4 magnitudes reveal a disk far brighter than HD 166191's, and disks like that dim and brighten on their own as dust structures orbit, warp, and collide at low speed. A genuine embryo collision inside such a disk would look much like this, and so would unremarkable disk weather. Nothing in Gaia, WISE, ZTF, or SPHEREx separates those two stories. A spectrum could: gas emission, accretion signatures, or a young age would favour the disk, while a mature, gas-poor star would make the collision reading serious.
+### Infrared light
 
-Everything else died more cleanly. The median scored dip changed by −0.002 mag in W2, and the 99th percentile reached only 0.051 mag, against HD 166191's 0.408 on the same second-brightest-visit statistic. The runners-up were a saturated bright binary whose NEOWISE visits span 1.8 mag, a crowded Galactic-plane field where W1 moves opposite to W2, and scan-direction contamination that flips W2 between two levels while W1 stays flat. ZTF confirms those stars show no recurring optical variability, though its coverage starts too late to judge the original dips themselves.
+A star 6.42 arcseconds northwest lies about one WISE resolution element away. The catalogue treated the pair as one source in 322 of 326 single-exposure rows. We fitted both positions in each half-year visit using ten local stars to measure the response to a point source. We then subtracted the previous year’s image, allowing the response to change. We let the extra light choose its own position.
 
-## Limits
+| 2019 visit vs same season in 2018 | Target change | Neighbour change | Offset of extra light from target | Change / empirical scatter |
+|---|---:|---:|---:|---:|
+| 25 Feb · 3.4 µm | +8.9% | +2.9% | 0.52″ | 3.75 |
+| 25 Feb · 4.6 µm | +10.3% | −6.2% | 0.81″ | 3.67 |
+| 23 Sep · 3.4 µm | +5.6% | +2.0% | 0.61″ | **2.35** |
+| 23 Sep · 4.6 µm | +9.1% | −1.4% | 0.16″ | 3.25 |
 
-This null covers bright main-sequence stars within about a kiloparsec whose dip Gaia sampled at least twice and whose infrared baseline NEOWISE recorded. Some 596 sustained dips happened too early to score that way, and we don't claim them. Catalogued eclipsing binaries and young objects were dropped upstream without knowing exactly what those classifiers do to a long dust dip, 11% of variability rows had no source counterpart, and a restless star can raise the dip threshold above HD 166191's depth. Our SPHEREx fits use one point source plus a local plane, without a full neighbour scene, so they support dust-versus-photosphere comparisons and nothing finer. The archive wouldn't return an exact denominator either, so we don't quote a collision rate.
+Each change had to exceed three times the larger of the field-star and off-event target scatter, with a positive residual within 2″ and no comparable neighbour explanation. All four positions passed. A change confined to the neighbour leaves 2.5–5.2 times more squared residual in the images. The weakest change failed the amplitude test. Pixels and overlapping annual differences are correlated. These ratios are descriptive and cannot be multiplied into a detection probability.
+
+### Physical interpretation
+
+| Quantity | Evidence and limitation |
+|---|---|
+| Distance and brightness | DR4 parallax 1.509 ± 0.014 mas gives 663 ± 6 pc by direct inversion, about 2,160 light-years. G = 11.45, BP−RP = 0.39. |
+| Star | DR4 gives 7,832 K and log g = 4.18. DR3 FLAME estimates 1.71 solar masses, 1.73 solar radii and 10.2 solar luminosities under a single-star model. Conflicting spectroscopic parameters make the age unreliable. |
+| Obscuring area | A 0.134-mag loss blocks 11.6% of the light, equivalent to an opaque patch of radius 0.34 stellar radii for a uniformly bright star. A diffuse cloud could be larger. |
+| Pre-existing dust | AllWISE W3 = 6.59, W4 = 3.86 mag. Relative to a 6,200–8,000 K blackbody normalized at 2MASS J, this is roughly 37–48 times the stellar flux at 12 µm and 390–510 times at 22 µm. The old disc is unmistakable. |
+| Extra emission | The February rise is about 2.2 mJy in each band. A single added blackbody gives roughly 1,280 K then 900 K in September. The allowed colours overlap widely. There is no measured cooling trend. |
+| Radial velocity | Of 38 Gaia velocities, five during the extended faint interval have median 36.5 km/s and 33 outside have median 35.5 km/s. The respective scatters are 2.6 and 3.1 km/s. Sparse sampling leaves companions and accretion open. |
+
+## How the survey worked
+
+The all-sky Gaia DR4 variability screen returned 124,775 dippers. A main-sequence colour and luminosity cut, G < 16, and precise parallaxes above 1 mas left 12,834. Further variability and colour cuts left 5,243 epoch curves. We required multiple faint bins spanning at least 30 days. Of **1,556 sustained-dip stars**, 960 had at least three baseline and two event-window NEOWISE visits. Of the other 596, 551 lacked the baseline, 42 had no usable visits and three lacked the remaining coverage. A catalogue magnitude cannot substitute for dated visits.
+
+For each run we measured the second-brightest 4.6 µm visit from two years before the start to a year after the end against the median before that window. We kept the strongest run per star. HD 166191 led at +0.408 mag. Its own pre-existing dust shows why a completely dust-free selection misses plausible impacts. The known examples informed the cuts. Injections through the optical selection recovered 90% of 0.20-mag, 400-day fades, 52% at 150 days and 16% of 0.60-mag, 90-day dips. This does not measure completeness for impacts.
+
+The **retrospective** comparison paired two visits around the dip with the same seasons a year earlier. We ranked stars by their weakest brightening over both bands and visits. HD 166191 scored 0.286 mag, this star 0.069 and the next 0.028. This star ranks third of 1,352 if we relax the historical baseline requirement. The extra higher score comes from a very bright, saturation-prone source. The rank is a prioritization tool chosen after seeing the data. It supplies no false-alarm probability or collision rate.
+
+See the [decision ledger](leads.csv), [test freeze and full checks](JOURNAL.md) and [offline replay](REPRODUCE.md).
 
 ## External Handoff
 
-Gaia 2995576720721521280 is the one object worth sending onward.
-The natural recipients are the ASASSN-21qj and Gaia-GIC-1 collision teams, who can judge the disk-versus-collision question quickly.
-One optical spectrum, plus a check of archival ASAS-SN photometry, would do more than any further catalogue work.
-The decision ledger in `leads.csv` may also save infrared-first searches from re-vetting these dips.
-We haven't contacted anyone or submitted anything.
+A suitable group is the University of Arizona debris-disc team that studied HD 166191.<br>
+Identify TYC 5360-1167-1 at 05h54m39.98s, −14°47′03.9″ and resolve its northwest neighbour.<br>
+Obtain high-resolution Hα, lithium and metal-line spectra in and out of a dip to test youth, accretion and binarity.<br>
+Pair optical monitoring with resolved infrared spectra to distinguish a new dust pulse from repeated obscuration.<br>
+Credit the earlier reports above. No external contact or submission has been made.
